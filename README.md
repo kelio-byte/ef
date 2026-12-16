@@ -30,14 +30,14 @@ tools/
     smiles.py             RDKit 解析、规范化、组分和结构、global 逆变换
 evaluation/ranking.py     仅候选，去重、聚合、排序
 evaluation/metrics.py     离线标签校验和 metrics_version=2
-scripts/                  预处理、训练、推理、评价与 GPU 维护
+scripts/                  预处理、训练、推理与评价
 tests/                    API、数据、训练、评价和固定样本回归
 data/raw/                 USPTO_50K、global 增强视图与 SPE 规则
 data/processed/           M500 和插删预对齐数据
 frozen_models/edit_flows/ 500K 基线权重
 frozen_models/forward_prediction/  STEREO 正向权重
-outputs/                  本地小规模推理与评分
-training_runs/            共享守护、运行、TensorBoard 和完整评估
+outputs/                  按需生成的推理、评分与训练结果
+alive/                    GPU 守护脚本、配置及本地 state/
 ```
 
 ## 环境与资产
@@ -55,7 +55,7 @@ export PYTHONPATH="$PWD/../efretro_archived/experiments/Archived/data_preparatio
 
 - 基线：`frozen_models/edit_flows/insdel_checkpoint_step500000.pt`、`data/processed/uspto50k_m500_ins_del_only/example.vocab.src`、`data/raw/SPE_ChEMBL.txt` 前 500 次合并。只加载可信 checkpoint。加载时严格检查网络权重、动作空间、时间参数、scheduler、词表大小及 SHA-256。
 - 训练路径见 [train.yaml](configs/train.yaml)，推理路径和参数见 [inference.yaml](configs/inference.yaml)。CLI 覆盖 YAML。路径相对工作目录；可传绝对路径。数据搬迁后显式传 `--data-dir` 或 `--vocab`。自定义分词规则需和训练时一致，不能仅凭词表大小推断。
-- 下例默认 CPU。共享机器使用 CUDA **之前**必须按[共享锁与守护说明](training_runs/alive_maintenance/README.md)登记占用并确保退出自动恢复；这些 Python 入口本身不接管 GPU。
+- 下例默认 CPU。共享机器使用 CUDA **之前**必须按[共享锁与守护说明](alive/README.md)登记占用并确保退出自动恢复；这些 Python 入口本身不接管 GPU。
 
 ## 数据与训练
 
@@ -71,7 +71,7 @@ python scripts/preprocess.py align --source data/processed/uspto50k_m500 --outpu
 以下为正式训练命令，非快速测试。恢复时指定 `--checkpoint` 和匹配的训练配置，使用独立运行目录。原始配置保存在 `../efretro_archived/config.yaml`；新配置默认更新 1 后完整验证，之后每 10K 更新一次。使用 linear 时间桥及原 Noam 学习率，验证后恢复训练 RNG；查看 `tensorboard/`、`training_monitor.jsonl`、`validation_history.jsonl` 中损失、CEMR、学习率和梯度。当前默认按验证 CEMR 选模型。
 
 ```bash
-python scripts/train.py --config configs/train.yaml --device cpu --run_dir training_runs/my_insdel
+python scripts/train.py --config configs/train.yaml --device cpu --run_dir outputs/my_insdel
 ```
 
 ## 推理与评价
@@ -81,7 +81,7 @@ python scripts/inference.py --config configs/inference.yaml --split dev1000 --ma
 python scripts/evaluate.py --score-only --split dev1000 --output outputs/dev40 --workers 2
 ```
 
-`--max-products` 按**视图行**计。推理只读产物，写 `predictions.txt` 和 `sampling_metadata.json`。单独输入用 `--products path/to/src.txt`（每行一个空格分隔的 SPE 视图），无增强时加 `--augmentation 1`；评价自定义输入显式提供同序 `--targets`。已有指标用新的 `--metrics-output` 路径复评。去掉 `--score-only` 可在新目录串行推理与评分。默认分割为 dev1000；全量需显式 `--split test`，目录按 `training_runs/<run_id>/test_step500000/` 组织。
+`--max-products` 按**视图行**计。推理只读产物，写 `predictions.txt` 和 `sampling_metadata.json`。单独输入用 `--products path/to/src.txt`（每行一个空格分隔的 SPE 视图），无增强时加 `--augmentation 1`；评价自定义输入显式提供同序 `--targets`。已有指标用新的 `--metrics-output` 路径复评。去掉 `--score-only` 可在新目录串行推理与评分。默认分割为 dev1000；全量需显式 `--split test`，目录按 `outputs/<run_id>/test_step500000/` 组织。
 
 基线每 32 个视图一批，seed 42，每视图独立运行 9 次，固定 100 步等间隔时间网格，K=1、M=2。步长为 1/N，末步补齐到 t=1。可切换 `--n-children`、`--n-runs`、`--n-steps` 和 `--child-selection-backend auto|cpu`。训练时间桥仍由 checkpoint 指定，和采样时间网格是两个概念。
 

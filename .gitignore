@@ -5,8 +5,7 @@ __pycache__/
 .ipynb_checkpoints/
 .venv/
 outputs/
-training_runs/
-training_run/
+/alive/state/
 /frozen_models/**/*.pt
 /data/raw/USPTO_50K*/
 /data/processed/**/*.txt

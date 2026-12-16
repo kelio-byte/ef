@@ -1,4 +1,4 @@
-"""Maintain idle GPU keepers in training_runs/alive_maintenance.
+"""Maintain idle GPU keepers in alive/state.
 
 All launchers share gpu<N>.lock and gpu<N>.json with this guard. A registered
 worker keeps its GPU lease while it is starting, even before CUDA is initialized.
@@ -16,7 +16,7 @@ import subprocess
 import time
 
 ROOT = Path(__file__).resolve().parents[1]
-CONTROL = Path(os.environ.get("EFRETRO_GPU_LOCK_DIR", ROOT / "training_runs/alive_maintenance"))
+CONTROL = Path(os.environ.get("EFRETRO_GPU_LOCK_DIR", ROOT / "alive/state"))
 PYTHON = ROOT.parent / "new_env/bin/python"
 CHILDREN = {}
 
@@ -111,7 +111,7 @@ def reconcile(gpu):
                        MKL_NUM_THREADS="1", OPENBLAS_NUM_THREADS="1")
             with (CONTROL / f"alive_gpu{gpu}.log").open("a") as log:
                 child = subprocess.Popen(
-                    [str(PYTHON), "-u", str(ROOT / f"alive-{gpu}.py")], cwd=ROOT, env=env,
+                    [str(PYTHON), "-u", str(ROOT / "alive" / f"alive-{gpu}.py")], cwd=ROOT, env=env,
                     stdin=subprocess.DEVNULL, stdout=log, stderr=subprocess.STDOUT,
                     start_new_session=True,
                 )

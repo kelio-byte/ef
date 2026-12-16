@@ -4,8 +4,8 @@ Choose methods and implementation to suit the research goal. Keep experiment-spe
 
 ## GPU and artifacts
 
-- Keep exactly one `alive` on each idle GPU. Before GPU work, ensure automatic restoration on success or failure via the [shared guard and locks](training_runs/alive_maintenance/README.md). Do not disturb other GPUs.
-- Store runtimes, checkpoints, `tensorboard/` and full evaluations (`test_step<step>/`) under `training_runs/<run_id>/`. Keep analysis and reproducibility evidence in the experiment workspace. Run temporary checks in system temp directories and clean up.
+- Keep exactly one `alive` on each idle GPU. Before GPU work, ensure automatic restoration on success or failure via the [shared guard and locks](alive/README.md). Do not disturb other GPUs.
+- Store runtimes, checkpoints, `tensorboard/` and full evaluations (`test_step<step>/`) under `outputs/<run_id>/`. Keep analysis and reproducibility evidence in the experiment workspace. Run temporary checks in system temp directories and clean up.
 - Preserve original configs, source snapshots, checkpoints, sampling evidence and metrics. Record relocations and backfills separately.
 
 ## Training

@@ -820,7 +820,7 @@ def run_training(args, context: DistributedContext) -> None:
         elif args.save_dir:
             proposed_save_dir = os.path.join(args.save_dir, dataset_name, timestamp)
         else:
-            proposed_save_dir = os.path.join("training_runs", dataset_name, timestamp)
+            proposed_save_dir = os.path.join("outputs", dataset_name, timestamp)
     else:
         proposed_save_dir = None
     save_dir = broadcast_from_main(proposed_save_dir, context)
