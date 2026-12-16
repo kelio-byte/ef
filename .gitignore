@@ -7,3 +7,8 @@ __pycache__/
 outputs/
 training_runs/
 training_run/
+/frozen_models/**/*.pt
+/data/raw/USPTO_50K*/
+/data/processed/**/*.txt
+/data/processed/**/*.npz
+/data/processed/**/*.pt

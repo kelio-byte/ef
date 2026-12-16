@@ -1,0 +1,216 @@
+{
+  "metrics_version": 2,
+  "reaction_count": 2,
+  "top_k_accuracy_percent": {
+    "1": 50.0,
+    "2": 50.0,
+    "3": 100.0,
+    "4": 100.0,
+    "5": 100.0,
+    "6": 100.0,
+    "7": 100.0,
+    "8": 100.0,
+    "9": 100.0,
+    "10": 100.0
+  },
+  "top_k_hits": [
+    1,
+    1,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2
+  ],
+  "oracle_any_percent": 100.0,
+  "invalid_rate_percent": 3.888888888888889,
+  "invalid_candidate_count": 14,
+  "candidate_count": 360,
+  "correct_candidate_count": 169,
+  "correct_candidate_rate_percent": 46.94444444444444,
+  "correct_candidate_counts_by_reaction": [
+    159,
+    10
+  ],
+  "invalid_at_1_percent": 2.5,
+  "target_ranks": [
+    1,
+    3
+  ],
+  "oracle_any_by_reaction": [
+    true,
+    true
+  ],
+  "invalid_rate_by_reaction": [
+    0.027777777777777776,
+    0.05
+  ],
+  "invalid_at_1_by_reaction": [
+    0.0,
+    0.05
+  ],
+  "aggregation_mode": "view_support",
+  "aggregation_tie_break": "view count descending; raw count descending; canonical SMILES ascending",
+  "score_alpha": null,
+  "augmentation": 20,
+  "n_runs": 9,
+  "beam_size": 9,
+  "view_count": 40,
+  "correct_view_count": 27,
+  "correct_view_rate_percent": 67.5,
+  "correct_view_counts_by_reaction": [
+    20,
+    7
+  ],
+  "top1_view_cohorts": {
+    "top1_hit": {
+      "reaction_count": 1,
+      "view_count": 20,
+      "correct_view_count": 20,
+      "correct_view_rate_percent": 100.0
+    },
+    "top1_miss": {
+      "reaction_count": 1,
+      "view_count": 20,
+      "correct_view_count": 7,
+      "correct_view_rate_percent": 35.0
+    }
+  },
+  "top1_hit_view_rate_percent": 100.0,
+  "top1_miss_view_rate_percent": 35.0,
+  "view_support_top_k_accuracy_percent": {
+    "1": 50.0,
+    "2": 50.0,
+    "3": 100.0,
+    "4": 100.0,
+    "5": 100.0,
+    "6": 100.0,
+    "7": 100.0,
+    "8": 100.0,
+    "9": 100.0,
+    "10": 100.0
+  },
+  "raw_frequency_top_k_accuracy_percent": {
+    "1": 50.0,
+    "2": 50.0,
+    "3": 100.0,
+    "4": 100.0,
+    "5": 100.0,
+    "6": 100.0,
+    "7": 100.0,
+    "8": 100.0,
+    "9": 100.0,
+    "10": 100.0
+  },
+  "aggregation_metrics": {
+    "view_support": {
+      "aggregation_mode": "view_support",
+      "aggregation_tie_break": "view count descending; raw count descending; canonical SMILES ascending",
+      "top_k_accuracy_percent": {
+        "1": 50.0,
+        "2": 50.0,
+        "3": 100.0,
+        "4": 100.0,
+        "5": 100.0,
+        "6": 100.0,
+        "7": 100.0,
+        "8": 100.0,
+        "9": 100.0,
+        "10": 100.0
+      },
+      "top_k_hits": [
+        1,
+        1,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "target_ranks": [
+        1,
+        3
+      ],
+      "top1_view_cohorts": {
+        "top1_hit": {
+          "reaction_count": 1,
+          "view_count": 20,
+          "correct_view_count": 20,
+          "correct_view_rate_percent": 100.0
+        },
+        "top1_miss": {
+          "reaction_count": 1,
+          "view_count": 20,
+          "correct_view_count": 7,
+          "correct_view_rate_percent": 35.0
+        }
+      }
+    },
+    "raw_frequency": {
+      "aggregation_mode": "raw_frequency",
+      "aggregation_tie_break": "raw count descending; view count descending; canonical SMILES ascending",
+      "top_k_accuracy_percent": {
+        "1": 50.0,
+        "2": 50.0,
+        "3": 100.0,
+        "4": 100.0,
+        "5": 100.0,
+        "6": 100.0,
+        "7": 100.0,
+        "8": 100.0,
+        "9": 100.0,
+        "10": 100.0
+      },
+      "top_k_hits": [
+        1,
+        1,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "target_ranks": [
+        1,
+        3
+      ],
+      "top1_view_cohorts": {
+        "top1_hit": {
+          "reaction_count": 1,
+          "view_count": 20,
+          "correct_view_count": 20,
+          "correct_view_rate_percent": 100.0
+        },
+        "top1_miss": {
+          "reaction_count": 1,
+          "view_count": 20,
+          "correct_view_count": 7,
+          "correct_view_rate_percent": 35.0
+        }
+      }
+    }
+  },
+  "metric_definitions": {
+    "correct_view_rate_percent": "100 * views with at least one complete canonical target match / all views",
+    "correct_candidate_rate_percent": "100 * raw candidate slots matching the complete canonical target / all raw candidate slots, including repeated and invalid candidates",
+    "top1_hit_view_rate_percent": "100 * correct views in primary-ranking Top-1-hit reactions / all views in those reactions",
+    "top1_miss_view_rate_percent": "100 * correct views in primary-ranking Top-1-miss reactions / all views in those reactions",
+    "cohorts_by_ranking": "aggregation_metrics stores each ranking's own Top-1 cohorts, including numerator and denominator",
+    "empty_cohort_rate": "null when the cohort contains zero views",
+    "invalid_rate_percent": "100 * invalid raw candidate slots / all raw candidate slots, including repeated candidates",
+    "oracle_any_percent": "100 * reactions with a correct candidate in any view/run / all reactions",
+    "raw_frequency_top_k_accuracy_percent": "Rank by raw candidate count descending, then view support descending, then canonical SMILES ascending"
+  },
+  "n_children": 2,
+  "predictions_sha256": "444c2752a6ef75c1a49e29dd7319ac52113dbdc39d9b0be34e7156a01ae1b080",
+  "targets_sha256": "1862b520154415e10af85bcdc2d466e741ede4643f58750f9c36f6d224fffdaf"
+}

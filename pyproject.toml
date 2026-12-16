@@ -5,7 +5,7 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "efretro"
 version = "0.1.0"
-description = "Reproducible product-memory SPE-M500 retrosynthesis"
+description = "Insert/delete Edit Flows for retrosynthesis"
 requires-python = ">=3.10,<3.11"
 dependencies = ["torch==2.7.1", "numpy==1.23.5", "rdkit==2026.3.4", "PyYAML==6.0.3", "tqdm==4.67.1", "tensorboard==2.21.0"]
 
@@ -13,4 +13,7 @@ dependencies = ["torch==2.7.1", "numpy==1.23.5", "rdkit==2026.3.4", "PyYAML==6.0
 preprocess = ["SmilesPE==0.0.3"]
 
 [tool.setuptools.packages.find]
-include = ["edit_flows*"]
+include = ["tools", "tools.*", "evaluation", "evaluation.*"]
+
+[tool.setuptools.package-data]
+"tools.forward_prediction" = ["LICENSE.md"]

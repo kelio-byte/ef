@@ -1,0 +1,360 @@
+c1c( O c2ccn c3cc( OC) c( C(=O)O . N CC OC) cc2 3)cc c2[nH] cc c12
+c1c( O c2ccn c3cc( OC) c( C(=O)O . N CC OC) cc2 3)cc c2[nH] cc c12
+c1c( O c2ccn c3cc( OC) c( C(=O)O . N CC OC) cc2 3)cc c2[nH] cc c12
+c1c( O c2ccn c3cc( OC) c( C(=O)O . N CC OC) cc2 3)cc c2[nH] cc c12
+c1c( O c2ccn c3cc( OC) c( C(=O)O . N CC OC) cc2 3)cc c2[nH] cc c12
+c1c( O c2ccn c3cc( OC) c( C(=O)O . N CC OC) cc2 3)cc c2[nH] cc c12
+c1c( O c2ccn c3cc( OC) c( C(=O)O . N CC OC) cc2 3)cc c2[nH] cc c12
+c1c( O c2ccn c3cc( OC) c( C(=O)O . N CC OC) cc2 3)cc c2[nH] cc c12
+c1c( O c2ccn c3cc( OC) c( C(=O)O . N CC OC) cc2 3)cc c2[nH] cc c12
+[nH]1 c2ccc( O c3cc n c4cc( OC) c( C(=O)O . N CC OC) cc3 4 )cc2 cc1
+[nH]1 c2ccc( O c3cc n c4cc( OC) c( C(=O)O . N CC OC) cc3 4 )cc2 cc1
+[nH]1 c2ccc( O c3cc n c4cc( OC) c( C(=O)O . N CC OC) cc3 4 )cc2 cc1
+[nH]1 c2ccc( O c3cc n c4cc( OC) c( C(=O)O . N CC OC) cc3 4 )cc2 cc1
+[nH]1 c2ccc( O c3cc n c4cc( OC) c( C(=O)O . N CC OC) cc3 4 )cc2 cc1
+[nH]1 c2ccc( O c3cc n c4cc( OC) c( C(=O)O . N CC OC) cc3 4 )cc2 cc1
+[nH]1 c2ccc( O c3cc n c4cc( OC) c( C(=O)O . N CC OC) cc3 4 )cc2 cc1
+[nH]1 c2ccc( O c3cc n c4cc( OC) c( C(=O)O . N CC OC) cc3 4 )cc2 cc1
+[nH]1 c2ccc( O c3cc n c4cc( OC) c( C(=O)O . N CC OC) cc3 4 )cc2 cc1
+c1[nH] c2ccc( O c3cc n c4cc( OC) c( C(=O)O . N CC OC) cc3 4 )cc2 c1
+c1[nH] c2ccc( O c3cc n c4cc( OC) c( C(=O) Cl . N CC OC) cc3 4 )cc2 c1
+c1[nH] c2ccc( O c3cc n c4cc( OC) c( C(=O)O . N CC OC) cc3 4 )cc2 c1
+c1[nH] c2ccc( O c3cc n c4cc( OC) c( C(=O)O . N CC OC) cc3 4 )cc2 c1
+c1[nH] c2ccc( O c3cc n c4cc( OC) c( C(=O)O . N CC OC) cc3 4 )cc2 c1
+c1[nH] c2ccc( O c3cc n c4cc( OC) c( C(=O)O . N CC OC) cc3 4 )cc2 c1
+c1[nH] c2ccc( O c3cc n c4cc( OC) c( C(=O) Cl . N CC OC) cc3 4 )cc2 c1
+c1[nH] c2ccc( O c3cc n c4cc( OC) c( C(=O)O . N CC OC) cc3 4 )cc2 c1
+c1[nH] c2ccc( O c3cc n c4cc( OC) c( C(=O)O . N CC OC) cc3 4 )cc2 c1
+c12 ccc( O c3cc n c4cc( OC) c( C(=O)O . N CC OC) cc3 4 )cc1 cc [nH] 2
+c12 ccc( O c3cc n c4cc( OC) c( C(=O)O . N CC OC) cc3 4 )cc1 cc [nH] 2
+c12 ccc( O c3cc n c4cc( OC) c( C(=O)O . N CC OC) cc3 4 )cc1 cc [nH] 2
+c12 ccc( O c3cc n c4cc( OC) c( C(=O)O . N CC OC) cc3 4 )cc1 cc [nH] 2
+c12 ccc( O c3cc n c4cc( OC) c( C(=O)O . N CC OC) cc3 4 )cc1 cc [nH] 2
+c12 ccc( O c3cc n c4cc( OC) c( C(=O)O . N CC OC) cc3 4 )cc1 cc [nH] 2
+c12 ccc( O c3cc n c4cc( OC) c( C(=O)O . N CC OC) cc3 4 )cc1 cc [nH] 2
+c12 ccc( O c3cc n c4cc( OC) c( C(=O)O . N CC OC) cc3 4 )cc1 cc [nH] 2
+c12 ccc( O c3cc n c4cc( OC) c( C(=O)O . N CC OC) cc3 4 )cc1 cc [nH] 2
+C( c1c( OC) cc2 n ccc( O c3cc c4 [nH] cc c4 c3) c2 c1) (=O) O . N CC OC
+C( c1c( OC) cc2 n ccc( O c3cc c4 [nH] cc c4 c3) c2 c1) (=O) O . N CC OC
+C( c1c( OC) cc2 n ccc( O c3cc c4 [nH] cc c4 c3) c2 c1) (=O) O . N CC OC
+C( c1c( OC) cc2 n ccc( O c3cc c4 [nH] cc c4 c3) c2 c1) (=O) O N CC OC
+C( c1c( OC) cc2 n ccc( O c3cc c4 [nH] cc c4 c3) c2 c1) (=O) O . N CC OC
+C( c1c( OC) cc2 n ccc( O c3cc c4 [nH] cc c4 c3) c2 c1) (=O) O . N CC OC
+C( c1c( OC) cc2 n ccc( O c3cc c4 [nH] cc c4 c3) c2 c1) (=O) O . N CC OC
+C( c1c( OC) cc2 n ccc( O c3cc c4 [nH] cc c4 c3) c2 c1) (=O) O . N CC OC
+C( c1c( OC) cc2 n ccc( O c3cc c4 [nH] cc c4 c3) c2 c1) (=O) O . N CC OC
+c1( OC) c( C(=O)O . N CC OC) cc2 c( c1) n ccc2 O c1cc c2[nH] cc c2c1
+c1( OC) c( C(=O)O . N CC OC) cc2 c( c1) n ccc2 O c1cc c2[nH] cc c2c1
+c1( OC) c( C(=O)O . N CC OC) cc2 c( c1) n ccc2 O c1cc c2[nH] cc c2c1
+c1( OC) c( C(=O)O . N CC OC) cc2 c( c1) n ccc2 O c1cc c2[nH] cc c2c1
+c1( OC) c( C(=O)O . N CC OC) cc2 c( c1) n ccc2 O c1cc c2[nH] cc c2c1
+c1( OC) c( C(=O)O . N CC OC) cc2 c( c1) n ccc2 O c1cc c2[nH] cc c2c1
+c1( OC) c( OC . N CC OC) cc2 c( c1) n ccc2 O c1cc c2[nH] cc c2c1
+c1( OC) c( C(=O)O . N CC OC) cc2 c( c1) n ccc2 O c1cc c2[nH] cc c2c1
+c1( OC) c( C(=O)O . N CC OC) cc2 c( c1) n ccc2 O c1cc c2[nH] cc c2c1
+c12 cc( OC) c( C(=O)O . N CC OC) cc1 c( O c1cc c3 [nH] ccc3 c1 )cc n2
+c12 cc( OC) c( C(=O)O . N CC OC) cc1 c( O c1cc c3 [nH] ccc3 c1 )cc n2
+c12 cc( OC) c( C(=O)O . N CC OC) cc1 c( O c1cc c3 [nH] ccc3 c1 )cc n2
+c12 cc( OC) c( C(=O)O . N CC OC) cc1 c( O c1cc c3 [nH] ccc3 c1 )cc n2
+c12 cc( OC) c( C(=O)O . N CC OC) cc1 c( O c1cc c3 [nH] ccc3 c1 )cc n2
+c12 cc( OC) c( C(=O)O . N CC OC) cc1 c( O c1cc c3 [nH] ccc3 c1 )cc n2
+c12 cc( OC) c( C(=O)O . N CC OC) cc1 c( O c1cc c3 [nH] ccc3 c1 )cc n2
+c12 cc( OC) c( C(=O)O . N CC OC) cc1 c( O c1cc c3 [nH] ccc3 c1 )cc n2
+c12 cc( OC) c( C(=O)O . N CC OC) cc1 c( O c1cc c3 [nH] ccc3 c1 )cc n2
+c1cn c2cc( OC) c( C(=O)O . N CC OC) cc2 c1 O c1cc c2[nH] cc c2c1
+c1cn c2cc( OC) c( C(=O)O . N CC OC) cc2 c1 O c1cc c2[nH] cc c2c1
+c1cn c2cc( OC) c( C(=O)O . N CC OC) cc2 c1 O c1cc c2[nH] cc c2c1
+c1cn c2cc( OC) C(=O)O . N CC OC) cc2 c1 O c1cc c2[nH] cc c2c1
+c1cn c2cc( OC) c( C(=O)O . N CC OC) cc2 c1 O c1cc c2[nH] cc c2c1
+c1cn c2cc( OC) c( C(=O)O . N CC OC) cc2 c1 O c1cc c2[nH] cc c2c1
+c1cn c2cc( OC) c( C(=O)O . N CC OC) cc2 c1 O c1cc c2[nH] cc c2c1
+c1cn c2cc( OC) c( . N CC OC) cc2 c1 O c1cc c2[nH] cc c2c1
+c1cn c2cc( OC) c( C(=O)O . N CC OC) cc2 c1 O c1cc c2[nH] cc c2c1
+O( c1c( C(=O)O . N CC OC) cc2 c( c1) n ccc2 O c1cc c2[nH] ccc2 c1) C
+O( c1c( C(=O)O . N CC OC) cc2 c( c1) n ccc2 O c1cc c2[nH] ccc2 c1) C
+O( c1c( C(=O) OC . N C(=O)N CC OC) cc2 c( c1) n ccc2 O c1cc c2[nH] ccc2 c1) C
+O( c1c( C(=O)O . N CC OC) cc2 c( c1) n ccc2 O c1cc c2[nH] ccc2 c1) C
+O( c1c( C(=O)O . N CC OC) cc2 c( c1) n ccc2 O c1cc c2[nH] ccc2 c1) C
+O( c1c( C(=O)O . N CC OC) cc2 c( c1) n ccc2 O c1cc c2[nH] ccc2 c1) C
+O( c1c( C(=O)O . N CC OC) cc2 c( c1) n ccc2 O c1cc c2[nH] ccc2 c1) C
+O( c1c( C(=O)O . N CC OC) cc2 c( c1) n ccc2 O c1cc c2[nH] ccc2 c1) C
+O( c1c( C(=O)O . N CC OC) cc2 c( c1) n ccc2 O c1cc c2[nH] ccc2 c1) C
+c1( C(=O)O . N CC OC)c(OC) cc2 n ccc( O c3cc c4 [nH] cc c4 c3) c2c1
+c1( C(=O)O . N CC OC)c(OC) cc2 n ccc( O c3cc c4 [nH] cc c4 c3) c2c1
+c1( C(=O)O . N CC OC)c(OC) cc2 n ccc( O c3cc c4 [nH] cc c4 c3) c2c1
+c1( C(=O)O . N CC OC)c(OC) cc2 n ccc( O c3cc c4 [nH] cc c4 c3) c2c1
+c1( C(=O)O . N CC OC)c(OC) cc2 n ccc( O c3cc c4 [nH] cc c4 c3) c2c1
+c1( . CC OC)c(OC) cc2 n ccc( O c3cc c4 [nH] cc c4 c3) c2c1
+c1( C(=O)O . N CC OC)c(OC) cc2 n ccc( O c3cc c4 [nH] cc c4 c3) c2c1
+c1( C(=O)O . N CC OC)c(OC) cc2 n ccc( O c3cc c4 [nH] cc c4 c3) c2c1
+c1( C(=O)O . N CC OC)c(OC) cc2 n ccc( O c3cc c4 [nH] cc c4 c3) c2c1
+O (C) CCN . C(O) ( c1c( OC) cc2 n ccc( O c3cc c4 [nH] cc c4 c3) c2 c1) =O
+O (C) CCN . C(O) ( c1c( OC) cc2 n ccc( O c3cc c4 [nH] cc c4 c3) c2 c1) =O
+O (C) CCN . C(O) ( c1c( OC) cc2 n ccc( O c3cc c4 [nH] cc c4 c3) c2 c1) =O
+O (C) CCN . C(O) ( c1c( OC) cc2 n ccc( O c3cc c4 [nH] cc c4 c3) c2 c1) =O
+O (C) CCN . C(O) ( c1c( OC) cc2 n ccc( O c3cc c4 [nH] cc c4 c3) c2 c1) =O
+O (C) CCN . C(O) ( c1c( OC) cc2 n ccc( O c3cc c4 [nH] cc c4 c3) c2 c1) =O
+O (C) CCN . C(O) ( c1c( OC) cc2 n ccc( O c3cc c4 [nH] cc c4 c3) c2 c1) =O
+O (C) CCN . C(O) ( c1c( OC) cc2 n ccc( O c3cc c4 [nH] cc c4 c3) c2 c1) =O
+O (C) CCN . C(O) ( c1c( OC) cc2 n ccc( O c3cc c4 [nH] cc c4 c3) c2 c1) =O
+CO c1c( C(=O)O . N CC OC) cc2 c( c1) n ccc2 O c1cc c2[nH] cc c2c1
+CO c1c( C(=O) OC . N CC OC) cc2 c( c1) n ccc2 O c1cc c2[nH] cc c2c1
+CO c1c( C(=O)O . N CC OC) cc2 c( c1) n ccc2 O c1cc c2[nH] cc c2c1
+CO c1c( C(=O) OC . N CC OC) cc2 c( c1) n ccc2 O c1cc c2[nH] cc c2c1
+CO c1c( C(=O)O . N CC OC) cc2 c( c1) n ccc2 O c1cc c2[nH] cc c2c1
+CO c1c( C(=O)O . N CC OC) cc2 c( c1) n ccc2 O c1cc c2[nH] cc c2c1
+CO c1c( C(=O)O . N CC OC) cc2 c( c1) n ccc2 O c1cc c2[nH] cc c2c1
+CO c1c( C(=O) Cl . N CC OC) cc2 c( c1) n ccc2 O c1cc c2[nH] cc c2c1
+CO c1c( C(=O) OCC . N CC OC) cc2 c( c1) n ccc2 O c1cc c2[nH] cc c2c1
+C( OC) CN . C(O) ( c1c( OC) cc2 n ccc( O c3cc c4 [nH] cc c4 c3) c2 c1) =O
+C( OC) CN . C(O) ( c1c( OC) cc2 n ccc( O c3cc c4 [nH] cc c4 c3) c2 c1) =O
+C( OC) CN . C(O) ( c1c( OC) cc2 n ccc( O c3cc c4 [nH] cc c4 c3) c2 c1) =O
+C( OC) CN . C(O) ( c1c( OC) cc2 n ccc( O c3cc c4 [nH] cc c4 c3) c2 c1) =O
+C( OC) CN . C(O) ( c1c( OC) cc2 n ccc( O c3cc c4 [nH] cc c4 c3) c2 c1) =O
+C( OC) CN . C(O) ( c1c( OC) cc2 n ccc( O c3cc c4 [nH] cc c4 c3) c2 c1) =O
+C( OC) CN . C(O) ( c1c( OC) cc2 n ccc( O c3cc c4 [nH] cc c4 c3) c2 c1) =O
+C( OC) CN . C(O) c1c( OC) cc2 n ccc( O c3cc c4 [nH] cc c4 c3) c2 c1) =O
+C( OC) CN . C(O) ( c1c( OC) cc2 n ccc( O c3cc c4 [nH] cc c4 c3) c2 c1) =O
+c1c( OC) c( . N CC OC) cc2 c1n ccc2 O c1cc c2[nH] cc c2c1
+c1c( OC) c( C(=O)O . N CC OC) cc2 c1n ccc2 O c1cc c2[nH] cc c2c1
+c1c( OC) c( C(=O)O . N CC OC) cc2 c1n ccc2 O c1cc c2[nH] cc c2c1
+c1c( OC) c( C(=O)O . N CC OC) cc2 c1n ccc2 O c1cc c2[nH] cc c2c1
+c1c( OC) c( C(=O)O . N CC OC) cc2 c1n ccc2 O c1cc c2[nH] cc c2c1
+c1c( OC) c( C(=O) OC . N CC OC) cc2 c1n ccc2 O c1cc c2[nH] cc c2c1
+c1c( OC) c( C(=O)O . N CC OC) cc2 c1n ccc2 O c1cc c2[nH] cc c2c1
+c1c( OC) c( C(=O)O . N CC OC) cc2 c1n ccc2 O c1cc c2[nH] cc c2c1
+c1c( OC) C(=O)O . N CC OC) cc2 c1n ccc2 O c1cc c2[nH] cc c2c1
+c1( O c2ccn c3cc( OC) c( C(=O)O . N CC OC) cc2 3)cc c2[nH] cc c2c1
+c1( O c2ccn c3cc( OC) C(=O)O . N CC OC) cc2 3)cc c2[nH] cc c2c1
+c1( O c2ccn c3cc( OC) C(=O)O . N CC OC) cc2 3)cc c2[nH] cc c2c1
+c1( O c2ccn c3cc( OC) c( C(=O)O . N CC OC) cc2 3)cc c2[nH] cc c2c1
+c1( O c2ccn c3cc( OC) c( C(=O)O . N CC OC) cc2 3)cc c2[nH] cc c2c1
+c1( O c2ccn c3cc( OC) c( C(=O)O . N CC OC) cc2 3)cc c2[nH] cc c2c1
+c1( O c2ccn c3cc( OC) c( C(=O)O . N CC OC) cc2 3)cc c2[nH] cc c2c1
+c1( O c2ccn c3cc( OC) c( C(=O)O . N CC OC) cc2 3)cc c2[nH] cc c2c1
+c1( O c2ccn c3cc( OC) c( C(=O)O . N CC OC) cc2 3)cc c2[nH] cc c2c1
+C( CO C) N . C(O) ( c1c( OC) cc2 n ccc( O c3cc c4 [nH] cc c4 c3) c2 c1) =O
+C( CO C) N . C(O) ( c1c( OC) cc2 n ccc( O c3cc c4 [nH] cc c4 c3) c2 c1) =O
+C( CO C) N . C(O) ( c1c( OC) cc2 n ccc( O c3cc c4 [nH] cc c4 c3) c2 c1) =O
+C( CO C) N . C(O) ( c1c( OC) cc2 n ccc( O c3cc c4 [nH] cc c4 c3) c2 c1) =O
+C( CO C) N . C(O) ( c1c( OC) cc2 n ccc( O c3cc c4 [nH] cc c4 c3) c2 c1) =O
+C( CO C) N . C(O) ( c1c( OC) cc2 n ccc( O c3cc c4 [nH] cc c4 c3) c2 c1) =O
+C( CO C) N . C(O) ( c1c( OC) cc2 n ccc( O c3cc c4 [nH] cc c4 c3) c2 c1) =O
+C( CO C) N . C(O) ( c1c( OC) cc2 n ccc( O c3cc c4 [nH] cc c4 c3) c2 c1) =O
+C( CO C) N . C(O) ( c1c( OC) cc2 n ccc( O c3cc c4 [nH] cc c4 c3) c2 c1) =O
+c1( O c2cc c3 [nH] ccc3 c2 )cc n c2cc( OC) c( C(=O)O . N CC OC) cc1 2
+c1( O c2cc c3 [nH] ccc3 c2 )cc n c2cc( OC) c( C(=O)O . N CC OC) cc1 2
+c1( O c2cc c3 [nH] ccc3 c2 )cc n c2cc( OC) c( C(=O)O . N CC OC) cc1 2
+c1( O c2cc c3 [nH] ccc3 c2 )cc n c2cc( OC) c( C(=O)O . N CC OC) cc1 2
+c1( O c2cc c3 [nH] ccc3 c2 )cc n c2cc( OC) c( C(=O)O . N CC OC) cc1 2
+c1( O c2cc c3 [nH] ccc3 c2 )cc n c2cc( OC) c( C(=O)O . N CC OC) cc1 2
+c1( O c2cc c3 [nH] ccc3 c2 )cc n c2cc( OC) c( C(=O)O . N CC OC) cc1 2
+c1( O c2cc c3 [nH] ccc3 c2 )cc n c2cc( OC) c( C(=O)O . N CC OC) cc1 2
+c1( O c2cc c3 [nH] ccc3 c2 )cc n c2cc( OC) c( . N CC OC) cc1 2
+c1n c2cc( OC) c( C(=O)O . N CC OC) cc2 c( O c2cc c3 [nH] ccc3 c2)c1
+c1n c2cc( OC) c( C(=O)O . N CC OC) cc2 c( O c2cc c3 [nH] ccc3 c2)c1
+c1n c2cc( OC) c( C(=O)O . N CC OC) cc2 c( O c2cc c3 [nH] ccc3 c2)c1
+c1n c2cc( OC) c( C(=O)O . N CC OC) cc2 c( O c2cc c3 [nH] ccc3 c2)c1
+c1n c2cc( OC) c( C(=O)O . N CC OC) cc2 c( O c2cc c3 [nH] ccc3 c2)c1
+c1n c2cc( OC) c( C(=O)O . N CC OC) cc2 c( O c2cc c3 [nH] ccc3 c2)c1
+c1n c2cc( OC) C(=O)O . N CC OC) cc2 c( O c2cc c3 [nH] ccc3 c2)c1
+c1n c2cc( OC) c( C(=O)O . N CC OC) cc2 c( O c2cc c3 [nH] ccc3 c2)c1
+c1n c2cc( OC) c( C(=O)O . N CC OC) cc2 c( O c2cc c3 [nH] ccc3 c2)c1
+O( c1cc n c2cc( OC) c( C(=O)O . N CC OC) cc1 2) c1cc c2[nH] cc c2c1
+O( c1cc n c2cc( OC) c( C(=O)O . N CC OC) cc1 2) c1cc c2[nH] cc c2c1
+O( c1cc n c2cc( OC) c( C(=O)O . N CC OC) cc1 2) c1cc c2[nH] cc c2c1
+O( c1cc n c2cc( OC) c( C(=O)O . N CC OC) cc1 2) c1cc c2[nH] cc c2c1
+O( c1cc n c2cc( OC) c( C(=O)O . N CC OC) cc1 2) c1cc c2[nH] cc c2c1
+O( c1cc n c2cc( OC) c( C(=O)O . N CC OC) cc1 2) c1cc c2[nH] cc c2c1
+O( c1cc n c2cc( OC) c( C(=O)O . N CC OC) cc1 2) c1cc c2[nH] cc c2c1
+O( c1cc n c2cc( OC) c( C(=O)O . N CC OC) cc1 2) c1cc c2[nH] cc c2c1
+O( c1cc n c2cc( OC) c( C(=O)O . N CC OC) cc1 2) c1cc c2[nH] cc c2c1
+O=C( c1c( OC) cc2 n ccc( O c3cc c4 [nH] cc c4 c3) c2 c1) O . N CC OC
+O=C( c1c( OC) cc2 n ccc( O c3cc c4 [nH] cc c4 c3) c2 c1) O . N CC OC
+O=C( c1c( OC) cc2 n ccc( O c3cc c4 [nH] cc c4 c3) c2 c1) O . N CC OC
+O=C( c1c( OC) cc2 n ccc( O c3cc c4 [nH] cc c4 c3) c2 c1) O . N CC OC
+O=C( c1c( OC) cc2 n ccc( O c3cc c4 [nH] cc c4 c3) c2 c1) O . N CC OC
+O=C( c1c( OC) cc2 n ccc( Cl . O c3cc c4 [nH] cc c4 c3) c2 c1) N CC OC
+O=C( c1c( OC) cc2 n ccc( O c3cc c4 [nH] cc c4 c3) c2 c1) O . N CC OC
+O=C( c1c( OC) cc2 n ccc( O c3cc c4 [nH] cc c4 c3) c2 c1) O . N CC OC
+O=C( c1c( OC) cc2 n ccc( O c3cc c4 [nH] cc c4 c3) c2 c1) O . N CC OC
+c1( [N+](=O)[O-]) ccc( O C2( c3ccccc3) CCN( . C(=O) (C)C) CC2)cc1
+c1( [N+](=O)[O-]) ccc( O C2( c3ccccc3) CCN( . C(=O) (C)C) CC2)cc1
+c1( [N+](=O)[O-]) ccc( O C2( c3ccccc3) CCN( . C(=O) (C)C) CC2)cc1
+c1( [N+](=O)[O-]) ccc( O C2( c3ccccc3) CCN( . C(=O) (C)C) CC2)cc1
+c1( [N+](=O)[O-]) ccc( O C2( c3ccccc3) CCN( . C( Br) (C)C) CC2)cc1
+c1( [N+](=O)[O-]) ccc( O C2( c3ccccc3) CCN( . C(=O) (C)C) CC2)cc1
+c1( [N+](=O)[O-]) ccc( O C2( c3ccccc3) CCN( . C(=O) (C)C) CC2)cc1
+c1( [N+](=O)[O-]) ccc( O C2( c3ccccc3) CCN( . C(=O) (C)C) CC2)cc1
+c1( [N+](=O)[O-]) ccc( O C2( c3ccccc3) CCN( . C(=O) (C)C) CC2)cc1
+c1cc( C2( O . c3 (F) ccc( c3ccc( [N+](=O)[O-] )cc3) CCN( C(C)C) CC2 )ccc1
+c1cc( C2( O . c3 (F) ccc( [N+](=O)[O-] )cc3) CCN( C(C)C) CC2 )ccc1
+c1cc( C2( O . c3 (F) ccc( [N+](=O)[O-] )cc3) CCN( C(C)C) CC2 )ccc1
+c1cc( C2( O . c3 (F) ccc( [N+](=O)[O-] )cc3) CCN( C(C)C) CC2 )ccc1
+c1cc( C2( O c3ccc( [N+](=O)[O-] )cc3) CCN( . C(=O) (C)C) CC2 )ccc1
+c1cc( C2( O . c3 (F) ccc( [N+](=O)[O-] )cc3) CCN( C(C)C) CC2 )ccc1
+c1cc( C2( O . c3 (F) ccc( [N+](=O)[O-] )cc3) CCN( C(C)C) CC2 )ccc1
+c1cc( C2( O . c3 (F) ccc( [N+](=O)[O-] )cc3) CCN( C(C)C) CC2 )ccc1
+c1cc( C2( O . c3 (F) ccc( [N+](=O)[O-] )cc3) CCN( C(C)C) CC2 )ccc1
+CC(C) =O . N1 CCC( O c2ccc( [N+](=O)[O-] )cc2) ( c2ccccc2) CC1
+CC(C) =O . N1 CCC( O c2ccc( [N+](=O)[O-] )cc2) ( c2ccccc2) CC1
+CC(C) N1 CCC( O . c2 (F) ccc( [N+](=O)[O-] )cc2) ( c2ccccc2) CC1
+CC(C) =O . N1 CCC( O c2ccc( [N+](=O)[O-] )cc2) ( c2ccccc2) CC1
+CC(C) =O . N1 CCC( O c2ccc( [N+](=O)[O-] )cc2) ( c2ccccc2) CC1
+CC(C) N1 CCC( O . c2 (F) ccc( [N+](=O)[O-] )cc2) ( c2ccccc2) CC1
+CC(C) N1 CCC( O . c2 (F) ccc( [N+](=O)[O-] )cc2) ( c2ccccc2) CC1
+CC(C) =O . N1 CCC( O c2ccc( [N+](=O)[O-] )cc2) ( c2ccccc2) CC1
+CC(C) =O . N1 CCC( O c2ccc( [N+](=O)[O-] )cc2) ( c2ccccc2) CC1
+[O-] [N+](=O) c1ccc( O C2( c3ccccc3) CCN( . C(=O) (C)C) CC2)cc1
+[O-] [N+](=O) c1ccc( O C2( c3ccccc3) CCN( . C(=O) (C)C) CC2)cc1
+[O-] [N+](=O) c1ccc( O C2( c3ccccc3) CCN( . C(=O) (C)C) CC2)cc1
+[O-] [N+](=O) c1ccc( O C2( c3ccccc3) CCN( . C(=O) (C)C) CC2)cc1
+[O-] [N+](=O) c1ccc( O C2( c3ccccc3) CCN( . C(=O) (C)C) CC2)cc1
+[O-] [N+](=O) c1ccc( O C2( c3ccccc3) CCN( . C(=O) (C)C) CC2)cc1
+[O-] [N+](=O) c1ccc( O C2( c3ccccc3) CCN( . C( Br) (C)C) CC2)cc1
+[O-] [N+](=O) c1ccc( O C2( c3ccccc3) CCN( . C(=O) (C)C) CC2)cc1
+[O-] [N+](=O) c1ccc( O C2( c3ccccc3) CCN( . C(=O) (C)C) CC2)cc1
+CC(C) N1 CCC( O . c2 (F) ccc( [N+](=O)[O-] )cc2) ( c2ccccc2) CC1
+CC(C) Br . N1 CCC( O c2ccc( [N+](=O)[O-] )cc2) ( c2ccccc2) CC1
+CC(C) =O . N1 CCC( O c2ccc( [N+](=O)[O-] )cc2) ( c2ccccc2) CC1
+CC(C) =O . N1 CCC( O c2ccc( [N+](=O)[O-] )cc2) ( c2ccccc2) CC1
+CC(C) =O . N1 CCC( O c2ccc( [N+](=O)[O-] )cc2) ( c2ccccc2) CC1
+CC(C) N1 CCC( O . c2 (F) ccc( [N+](=O)[O-] )cc2) ( c2ccccc2) CC1
+CC(C) N1 CCC( O . (F) ccc( [N+](=O)[O-] )cc2) ( c2ccccc2) CC1
+CC(C) =O . N1 CCC( O c2ccc( [N+](=O)[O-] )cc2) ( c2ccccc2) CC1
+CC(C) N1 CCC( O . c2 (F) ccc( [N+](=O)[O-] )cc2) ( c2ccccc2) CC1
+C1( O . c2 (F) ccc( [N+](=O)[O-] )cc2) ( c2ccccc2) CCN( C(C)C) CC1
+C1( O . c2 (F) ccc( [N+](=O)[O-] )cc2) ( c2ccccc2) CCN( C(C)C) CC1
+C1( O . c2 (F) ccc( [N+](=O)[O-] )cc2) ( c2ccccc2) CCN( C(C)C) CC1
+C1( O . c2 (F) ccc( [N+](=O)[O-] )cc2) ( c2ccccc2) CCN( C(C)C) CC1
+C1( O . c2 (F) ccc( [N+](=O)[O-] )cc2) ( c2ccccc2) CCN( C(C)C) CC1
+C1( O . c2 (F) ccc( [N+](=O)[O-] )cc2) ( c2ccccc2) CCN( C(C)C) CC1
+C1( O . c2 (F) ccc( [N+](=O)[O-] )cc2) ( c2ccccc2) CCN( C(C)C) CC1
+C1( O c2 (F) ccc( [N+](=O)[O-] )cc2) ( c2ccccc2) CCN( C(C)C) CC1
+C1( O . c2 (F) ccc( [N+](=O)[O-] )cc2) ( c2ccccc2) CCN( C(C)C) CC1
+c1c( [N+](=O)[O-]) ccc( O C2( c3ccccc3) CCN( . C(=O) (C)C) CC2)c1
+c1c( [N+](=O)[O-]) ccc( O C2( c3ccccc3) CCN( . C(=O) (C)C) CC2)c1
+c1c( [N+](=O)[O-]) ccc( O C2( c3ccccc3) CCN( . C(=O) (C)C) CC2)c1
+c1c( [N+](=O)[O-]) ccc( O C2( c3ccccc3) CCN( . C(=O) (C)C) CC2)c1
+c1c( [N+](=O)[O-]) ccc( O C2( c3ccccc3) CCN( . C(=O) (C)C) CC2)c1
+c1c( [N+](=O)[O-]) ccc( O C2( c3ccccc3) CCN( . C(=O) (C)C) CC2)c1
+c1c( [N+](=O)[O-]) ccc( O C2( c3ccccc3) CCN( . C(=O) (C)C) CC2)c1
+c1c( [N+](=O)[O-]) ccc( O C2( c3ccccc3) CCN( . C(=O) (C)C) CC2)c1
+c1c( [N+](=O)[O-]) ccc( O C2( c3ccccc3) CCN( . C(=O) (C)C) CC2)c1
+c1( C2( O . c3 (F) ccc( [N+](=O)[O-] )cc3) CCN( C(C)C) CC2) ccccc1
+c1( C2( O . c3 (F) ccc( [N+](=O)[O-] )cc3) CCN( C(C)C) CC2) ccccc1
+c1( C2( O . c3 (F) ccc( [N+](=O)[O-] )cc3) CCN( C(C)C) CC2) ccccc1
+c1( C2( O . c3 (F) ccc( [N+](=O)[O-] )cc3) CCN( C(C)C) CC2) ccccc1
+c1( C2( O . c3 (F) ccc( [N+](=O)[O-] )cc3) CCN( C(C)C) CC2) ccccc1
+c1( C2( O . c3 (F) ccc( [N+](=O)[O-] )cc3) CCN( C(C)C) CC2) ccccc1
+c1( C2( O . c3 (F) ccc( [N+](=O)[O-] )cc3) CCN( C(C)C) CC2) ccccc1
+c1( C2( O . c3 (F) ccc( [N+](=O)[O-] )cc3) CCN( C(C)C) CC2) ccccc1
+c1( C2( O . c3 (F) ccc( [N+](=O)[O-] )cc3) CCN( C(C)C) CC2) ccccc1
+c1cccc( C2( O . c3 (F) ccc( [N+](=O)[O-] )cc3) CCN( C(C)C) CC2)c1
+c1cccc( C2( O . c3 (F) ccc( [N+](=O)[O-] )cc3) CCN( C(C)C) CC2)c1
+c1cccc( C2( O . c3 (F) ccc( [N+](=O)[O-] )cc3) CCN( C(C)C) CC2)c1
+c1cccc( C2( O . c3 (F) ccc( [N+](=O)[O-] )cc3) CCN( C(C)C) CC2)c1
+c1cccc( C2( O . c3 ( Br) ccc( [N+](=O)[O-] )cc3) CCN( C(C)C) CC2)c1
+c1cccc( C2( O . c3 (F) ccc( [N+](=O)[O-] )cc3) CCN( C(C)C) CC2)c1
+c1cccc( C2( O . c3 ( Br) ccc( [N+](=O)[O-] )cc3) CCN( C(C)C) CC2)c1
+c1cccc( C2( O . c3 ( I ) ccc( [N+](=O)[O-] )cc3) CCN( C(C)C) CC2)c1
+c1cccc( C2( O . c3 ccc( [N+](=O)[O-] )cc3) CCN( C(C)C) CC2)c1
+C1 C( O . c2 (F) ccc( [N+](=O)[O-] )cc2) ( c2ccccc2) CCN( C(C)C) C1
+C1 C( O . c2 (F) ccc( [N+](=O)[O-] )cc2) ( c2ccccc2) CCN( C(C)C) C1
+C1 C( O . c2 (F) ccc( [N+](=O)[O-] )cc2) ( c2ccccc2) CCN( C(C)C) C1
+C1 C( O . c2 (F) ccc( [N+](=O)[O-] )cc2) ( c2ccccc2) CCN( C(C)C) C1
+C1 C( O . c2 (F) ccc( [N+](=O)[O-] )cc2) ( c2ccccc2) CCN( C(C)C) C1
+C1 C( O . c2 (F) ccc( [N+](=O)[O-] )cc2) ( c2ccccc2) CCN( C(C)C) C1
+C1 C( O . c2 (F) ccc( [N+](=O)[O-] )cc2) ( c2ccccc2) CCN( C(C)C) C1
+C1 C( O . c2 (F) ccc( [N+](=O)[O-] )cc2) ( c2ccccc2) CCN( C(C)C) C1
+C1 C( O . c2 (F) ccc( [N+](=O)[O-] )cc2) ( c2ccccc2) CCN( C(C)C) C1
+C(C)(C) N1 CCC( O . c2 (F) ccc( [N+](=O)[O-] )cc2) ( c2ccccc2) CC1
+C(C)(C) Br . N1 CCC( O c2ccc( [N+](=O)[O-] )cc2) ( c2ccccc2) CC1
+C(C)(C) N1 CCC( O . c2 (F) ccc( [N+](=O)[O-] )cc2) ( c2ccccc2) CC1
+C(C)(C) N1 CCC( O . c2 (F) ccc( [N+](=O)[O-] )cc2) ( c2ccccc2) CC1
+C(C)(C) =O . N1 CCC( O c2ccc( [N+](=O)[O-] )cc2) ( c2ccccc2) CC1
+C(C)(C) =O . N1 CCC( O c2ccc( [N+](=O)[O-] )cc2) ( c2ccccc2) CC1
+C(C)(C) N1 CCC( O . c2 (F) ccc( [N+](=O)[O-] )cc2) ( c2ccccc2) CC1
+C(C)(C) =O . N1 CCC( O c2ccc( [N+](=O)[O-] )cc2) ( c2ccccc2) CC1
+C(C)(C) N1 CCC( O . c2 (F) ccc( [N+](=O)[O-] )cc2) ( c2ccccc2) CC1
+c1c( C2( O . c3 (F) ccc( [N+](=O)[O-] )cc3) CCN( C(C)C) CC2) cccc1
+c1c( C2( O . c3 (F) ccc( [N+](=O)[O-] )cc3) CCN( C(C)C) CC2) cccc1
+c1c( C2( O . c3 (F) ccc( [N+](=O)[O-] )cc3) CCN( C(C)C) CC2) cccc1
+c1c( C2( O . c3 (F) ccc( [N+](=O)[O-] )cc3) CCN( C(C)C) CC2) cccc1
+c1c( C2( O . c3 (F) ccc( [N+](=O)[O-] )cc3) CCN( C(C)C) CC2) cccc1
+c1c( C2( O . c3 (F) ccc( [N+](=O)[O-] )cc3) CCN( C(C)C) CC2) cccc1
+c1c( C2( O . c3 (F) ccc( [N+](=O)[O-] )cc3) CCN( C(C)C) CC2) cccc1
+c1c( C2( O . (F) ccc( [N+](=O)[O-] )cc3) CCN( C(C)C) CC2) cccc1
+c1c( C2( O . c3 (F) ccc( [N+](=O)[O-] )cc3) CCN( C(C)C) CC2) cccc1
+N1( . C(=O) (C)C) CCC( O c2ccc( [N+](=O)[O-] )cc2) ( c2ccccc2) CC1
+N1( . C(=O) (C)C) CCC( O c2ccc( [N+](=O)[O-] )cc2) ( c2ccccc2) CC1
+N1( . C(=O) (C)C) CCC( O c2ccc( [N+](=O)[O-] )cc2) ( c2ccccc2) CC1
+N1( C(C)C) CCC( O . c2 (F) ccc( [N+](=O)[O-] )cc2) ( c2ccccc2) CC1
+N1( C(C)C) CCC( O . c2 (F) ccc( [N+](=O)[O-] )cc2) ( c2ccccc2) CC1
+N1( C(C)C) CCC( O . c2 (F) ccc( [N+](=O)[O-] )cc2) ( c2ccccc2) CC1
+N1( C(C)C) CCC( O . c2 (F) ccc( [N+](=O)[O-] )cc2) ( c2ccccc2) CC1
+N1( C(C)C) CCC( O . c2 (F) ccc( [N+](=O)[O-] )cc2) ( c2ccccc2) CC1
+N1( C(C)C) CCC( O . c2 (F) ccc( [N+](=O)[O-] )cc2) ( c2ccccc2) CC1
+c1ccc( C2( O c3ccc( [N+](=O)[O-] )cc3) CCN( . C(=O) (C)C) CC2)cc1
+c1ccc( C2( O . c3 (F) ccc( [N+](=O)[O-] )cc3) CCN( C(C)C) CC2)cc1
+c1ccc( C2( O . c3 (F) ccc( [N+](=O)[O-] )cc3) CCN( C(C)C) CC2)cc1
+c1ccc( C2( O . c3 (F) ccc( [N+](=O)[O-] )cc3) CCN( C(C)C) CC2)cc1
+c1ccc( C2( O . c3 ( Br) ccc( [N+](=O)[O-] )cc3) CCN( C(C)C) CC2)cc1
+c1ccc( C2( O . c3 (F) ccc( [N+](=O)[O-] )cc3) CCN( C(C)C) CC2)cc1
+c1ccc( C2( O . c3 (F) ccc( [N+](=O)[O-] )cc3) CCN( C(C)C) CC2)cc1
+c1ccc( C2( O . c3 (F) ccc( [N+](=O)[O-] )cc3) CCN( C(C)C) CC2)cc1
+c1ccc( C2( O . c3 (F) ccc( [N+](=O)[O-] )cc3) CCN( C(C)C) CC2)cc1
+c1cc( [N+](=O)[O-] )ccc1 O C1( c2ccccc2) CCN( . C(=O) (C)C) CC1
+c1cc( [N+](=O)[O-] )ccc1 O C1( c2ccccc2) CCN( . C(=O) (C)C) CC1
+c1cc( [N+](=O)[O-] )ccc1 O C1( c2ccccc2) CCN( . C(=O) (C)C) CC1
+c1cc( [N+](=O)[O-] )ccc1 O C1( c2ccccc2) CCN( . C(=O) (C)C) CC1
+c1cc( [N+](=O)[O-] )ccc1 O C1( c2ccccc2) CCN( . C(=O) (C)C) CC1
+c1cc( [N+](=O)[O-] )ccc1 O C1( c2ccccc2) CCN( . C(=O) (C)C) CC1
+c1cc( [N+](=O)[O-] )ccc1 O C1( c2ccccc2) CCN( . C(=O) (C)C) CC1
+c1cc( [N+](=O)[O-] )ccc1 O C1( c2ccccc2) CCN( . C(=O) (C)C) CC1
+c1cc( [N+](=O)[O-] )ccc1 O C1( c2ccccc2) CCN( . C(=O) (C)C) CC1
+C1 CC( O c2ccc( [N+](=O)[O-] )cc2) ( c2ccccc2) CCN1 . C(=O) (C)C
+C1 CC( O c2ccc( [N+](=O)[O-] )cc2) ( c2ccccc2) CCN1 . C( Br) (C)C
+C1 CC( O c2ccc( [N+](=O)[O-] )cc2) ( c2ccccc2) CCN1 . C(=O) (C)C
+C1 CC( O c2ccc( [N+](=O)[O-] )cc2) ( c2ccccc2) CCN1 . C( Br) (C)C
+C1 CC( O c2ccc( [N+](=O)[O-] )cc2) ( c2ccccc2) CCN1 . C(=O) (C)C
+C1 CC( O c2ccc( [N+](=O)[O-] )cc2) ( c2ccccc2) CCN1 . C( Br) (C)C
+C1 CC( O c2ccc( [N+](=O)[O-] )cc2) ( c2ccccc2) CCN1 . C(=O) (C)C
+C1 CC( O c2ccc( [N+](=O)[O-] )cc2) ( c2ccccc2) CCN1 . C( Br) (C)C
+C1 CC( O c2ccc( [N+](=O)[O-] )cc2) ( c2ccccc2) CCN1 . C(=O) (C)C
+c1c( O C2( c3ccccc3) CCN( . C(=O) (C)C) CC2) ccc( [N+](=O)[O-]) c1
+c1c( O C2( c3ccccc3) CCN( . C(=O) (C)C) CC2) ccc( [N+](=O)[O-]) c1
+c1c( O C2( c3ccccc3) CCN( . C(=O) (C)C) CC2) ccc( [N+](=O)[O-]) c1
+c1c( O C2( c3ccccc3) CCN( . C(=O) (C)C) CC2) ccc( [N+](=O)[O-]) c1
+c1c( O C2( c3ccccc3) CCN( . C(=O) (C)C) CC2) ccc( [N+](=O)[O-]) c1
+c1c( O C2( c3ccccc3) CCN( . C( Br) (C)C) CC2) ccc( [N+](=O)[O-]) c1
+c1c( O C2( c3ccccc3) CCN( . C(=O) (C)C) CC2) ccc( [N+](=O)[O-]) c1
+c1c( O C2( c3ccccc3) CCN( . (C)C) CC2) ccc( [N+](=O)[O-]) c1
+c1c( F . O C2( c3ccccc3) CCN( C(C)C) CC2) ccc( [N+](=O)[O-]) c1
+c1( O C2( c3ccccc3) CCN( . C(=O) (C)C) CC2) ccc( [N+](=O)[O-] )cc1
+c1( O C2( c3ccccc3) CCN( . C(=O) (C)C) CC2) ccc( [N+](=O)[O-] )cc1
+c1( O C2( c3ccccc3) CCN( C(=O) (C)C) CC2) ccc( [N+](=O)[O-] )cc1
+c1( O C2( c3ccccc3) CCN( . C(=O) (C)C) C(C)C) CC2) ccc( [N+](=O)[O-] )cc1
+c1( O C2( c3ccccc3) CCN( . C(=O) (C)C) CC2) ccc( [N+](=O)[O-] )cc1
+c1( O C2( c3ccccc3) CCN( . C(=O) (C)C) CC2) ccc( [N+](=O)[O-] )cc1
+c1( F . O C2( c3ccccc3) CCN( C(C)C) CC2) ccc( [N+](=O)[O-] )cc1
+c1( O C2( c3ccccc3) CCN( C(=O) (C)C) CC2) ccc( [N+](=O)[O-] )cc1
+c1( O C2( c3ccccc3) CCN( . C(=O) (C)C) CC2) ccc( [N+](=O)[O-] )cc1
+C1 N( . C( Br) (C)C) CCC( O c2ccc( [N+](=O)[O-] )cc2) ( c2ccccc2) C1
+C1 N( C(C)C) CCC( O . c2 ccc( [N+](=O)[O-] )cc2) ( c2ccccc2) C1
+C1 N( C(C)C) CCC( O . c2 (F) ccc( [N+](=O)[O-] )cc2) ( c2ccccc2) C1
+C1 N( C(C)C) CCC( O . c2 (F) ccc( [N+](=O)[O-] )cc2) ( c2ccccc2) C1
+C1 N( C(C)C) CCC( O . c2 (F) ccc( [N+](=O)[O-] )cc2) ( c2ccccc2) C1
+C1 N( C(C)C) CCC( O . c2 (F) ccc( [N+](=O)[O-] )cc2) ( c2ccccc2) C1
+C1 N( C(C)C) CCC( O . c2 (F) ccc( [N+](=O)[O-] )cc2) ( c2ccccc2) C1
+C1 N( C(C)C) CCC( O . c2 (F) ccc( [N+](=O)[O-] )cc2) ( c2ccccc2) C1
+C1 N( C(C)C) CCC( O . c2 (F) ccc( [N+](=O)[O-] )cc2) ( c2ccccc2) C1
+O( . c1 (F) ccc( [N+](=O)[O-] )cc1) C1( c2ccccc2) CCN( C(C)C) CC1
+O( . c1 (F) ccc( [N+](=O)[O-] )cc1) C1( c2ccccc2) CCN( C(C)C) CC1
+O( . c1 (F) ccc( [N+](=O)[O-] )cc1) C1( c2ccccc2) CCN( C(C)C) CC1
+O( c1ccc( [N+](=O)[O-] )cc1) C1( c2ccccc2) CCN( . C(=O) (C)C) CC1
+O( . c1 (F) ccc( [N+](=O)[O-] )cc1) C1( c2ccccc2) CCN( C(C)C) CC1
+O( c1ccc( [N+](=O)[O-] )cc1) C1( c2ccccc2) CCN( . C(=O) (C)C) CC1
+O( . c1 (F) ccc( [N+](=O)[O-] )cc1) C1( c2ccccc2) CCN( C(C)C) CC1
+O( c1ccc( [N+](=O)[O-] )cc1) C1( c2ccccc2) CCN( . C(=O) (C)C) CC1
+O( c1 (F) ccc( [N+](=O)[O-] )cc1) C1( c2ccccc2) CCN( C(C)C) CC1

@@ -1,0 +1,119 @@
+{
+  "created_utc": "2026-11-14T10:55:34.982485+00:00",
+  "source_dataset": "data/uspto50k_m500",
+  "alignment": "minimum unit-cost edit distance using only match, insertion, deletion; no substitutions",
+  "traceback_priority": "match, delete, insert (while tracing from the sequence ends)",
+  "generator": "experiments/insert_delete_only/prepare.py",
+  "generator_sha256": "3196a53ed65382519a571c44bc3a66146a1741b1361a23afe6c945b81eed78ff",
+  "source_file_sha256": {
+    "example.vocab.src": "efb4e3ef2b62c57799287c53089f69abeaadfce1644679907f0fa241003d6483",
+    "train/src-train.txt": "4de9b0edf8644c971295aaed382a3174c95fbdac4a51db5e4b6f087276fddfe4",
+    "train/tgt-train.txt": "a9e99b1b825a8ae11e7469ddec326d8af255ed67930df2643ef15d2a6c7f4bde",
+    "val/src-val.txt": "6122011219400a36f5ce346a1ed41b7dfb593927a5414ac2d92cb4faccadaec4",
+    "val/tgt-val.txt": "80a078f587e9459d117c88c28a04b1ca4d1624c6f40bec7b907834e4b8c7b409",
+    "test/src-test.txt": "1b3663f61f7941229bb090ce463c3f68cf3eb4bc4038870c0fc14afac5a08f79",
+    "test/tgt-test.txt": "429bc62014b60ed52b0c0e74403dd32e68fa50b2f875e96db2b7a8d4160a8f99",
+    "dev1000/src.txt": "54384b145933d85ce707f2eb5b7551e4ba3d3ab9197686ea5f1664e608fd8439",
+    "dev1000/tgt.txt": "1862b520154415e10af85bcdc2d466e741ede4643f58750f9c36f6d224fffdaf",
+    "dev1000/manifest.json": "bde573a2d91d29dad6916a1ac09161899dd5e0aad4f66c17210f14e1ae093748",
+    "test2000/src.txt": "1a163181b25a05b78fe1cb77013bf7608f86dd5120efe18fa2c02d706e2622d2",
+    "test2000/tgt.txt": "bbd49340f1c87e8981bb654409531ef161cf3b4e845677887d5ec65b159f63cf",
+    "test2000/manifest.json": "1a2b8177ba20b8cbfd6b37944f08f45150d1e5fb8aa243ff1fac63131a9dd52b"
+  },
+  "verification": "aligned lengths match; removing GAP reconstructs the original token sequences; no double-GAP or substitution columns",
+  "splits": {
+    "train": {
+      "counts": {
+        "new_insertions": 3270821,
+        "new_deletions": 1068379,
+        "pairs": 800060,
+        "changed_pairs": 705220,
+        "original_edit_cost_total": 3302171,
+        "new_edit_cost_total": 4339200,
+        "original_substitutions": 1059001,
+        "max_alignment_length": 61
+      },
+      "original_mean_edit_cost": 4.127404194685399,
+      "new_mean_edit_cost": 5.423593230507712,
+      "edit_cost_increase_distribution": {
+        "0": 97317,
+        "1": 486043,
+        "2": 160574,
+        "3": 31734,
+        "4": 9530,
+        "5": 5419,
+        "6": 3773,
+        "7": 2441,
+        "8": 1426,
+        "9": 823,
+        "10": 464,
+        "11": 256,
+        "12": 135,
+        "13": 52,
+        "14": 25,
+        "15": 16,
+        "16": 16,
+        "17": 11,
+        "18": 1,
+        "19": 2,
+        "20": 2
+      },
+      "output": {
+        "train_aligned_src.txt": {
+          "sha256": "0ed8ccebe07f047c6b561e242f9ad7a855bb1b573cf45819e47412a2af1dd1a5",
+          "bytes": 68655489,
+          "lines": 800060
+        },
+        "train_aligned_tgt.txt": {
+          "sha256": "2c76d273f88d70a6eaf4f15b31dbcbbce052d7d722144b364bc7b49c5eb7ec24",
+          "bytes": 62408070,
+          "lines": 800060
+        }
+      }
+    },
+    "val": {
+      "counts": {
+        "new_insertions": 407394,
+        "new_deletions": 131919,
+        "pairs": 100020,
+        "changed_pairs": 87831,
+        "original_edit_cost_total": 410916,
+        "new_edit_cost_total": 539313,
+        "original_substitutions": 130713,
+        "max_alignment_length": 57
+      },
+      "original_mean_edit_cost": 4.108338332333533,
+      "new_mean_edit_cost": 5.3920515896820636,
+      "edit_cost_increase_distribution": {
+        "0": 12517,
+        "1": 60821,
+        "2": 19614,
+        "3": 4159,
+        "4": 1203,
+        "5": 621,
+        "6": 408,
+        "7": 294,
+        "8": 190,
+        "9": 95,
+        "10": 54,
+        "11": 16,
+        "12": 12,
+        "13": 12,
+        "14": 3,
+        "15": 1
+      },
+      "output": {
+        "val_aligned_src.txt": {
+          "sha256": "a9748735f0b3bc36993875b663fc07386189fd7290e8d4b85b8ac1579c93ad78",
+          "bytes": 8573772,
+          "lines": 100020
+        },
+        "val_aligned_tgt.txt": {
+          "sha256": "0c20db36934499a55a5977bc3af0de47f2f8ef8561090950db5c552b941f6a97",
+          "bytes": 7794039,
+          "lines": 100020
+        }
+      }
+    }
+  }
+}

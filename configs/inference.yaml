@@ -1,0 +1,12 @@
+# File input: one space-separated SPE view per line.
+inference:
+  data_dir: data/processed/uspto50k_m500_ins_del_only
+  split: dev1000
+  checkpoint: frozen_models/edit_flows/insdel_checkpoint_step500000.pt
+  device: cpu
+  augmentation: 20
+  seed: 42
+  n_runs: 9
+  n_children: 2
+  n_steps: 100
+  child_selection_backend: auto
